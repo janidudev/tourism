@@ -223,6 +223,10 @@ textarea {
   font-size: 22px;
   margin-top: 26px;
 }
+.wizard .mobilePlanStep,
+.wizard .mobileJourneyTotal {
+  display: none;
+}
 .planGrid {
   margin-top: 76px;
   display: grid;
@@ -356,6 +360,9 @@ textarea {
   border-top: var(--line);
   margin-top: 134px;
   padding-top: 42px;
+}
+.planActions {
+  display: contents;
 }
 .planNav button:first-child {
   min-height: 44px;
@@ -704,6 +711,215 @@ textarea {
   }
   .planNav .btn {
     font-size: 15px;
+  }
+}
+@media (max-width: 740px) {
+  .wizard {
+    width: 92%;
+    padding-block: 24px 20px;
+  }
+  .wizard h1 {
+    font-size: clamp(32px, 9.2vw, 45px);
+    line-height: 1.08;
+  }
+  .wizard .progress {
+    margin-bottom: 16px;
+  }
+  .wizard .progress button {
+    border-top-width: 3px;
+    border-radius: 4px;
+  }
+  .wizard .progress [aria-current] {
+    background: var(--sage);
+  }
+  .wizard .mobilePlanStep {
+    display: block;
+    margin: 10px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .wizard > p {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .wizard .planGrid {
+    gap: 18px;
+    margin: 24px 0 0;
+  }
+  .wizard .planFields h3 {
+    margin-bottom: 12px;
+  }
+  .wizard .poster {
+    display: none;
+  }
+  .wizard .choices {
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .wizard .choices button {
+    min-height: 50px;
+  }
+  .wizard label {
+    margin-bottom: 16px;
+  }
+  .wizard :is(input, select, textarea, .alert) {
+    scroll-margin-block-end: 100px;
+  }
+  .wizard .group .spread {
+    min-height: 58px;
+  }
+  .wizard .counter {
+    border: var(--line);
+    border-radius: 9px;
+    background: #fff;
+    font-variant-numeric: tabular-nums;
+  }
+  .wizard .counter button {
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 21px;
+  }
+  .wizard .counter span {
+    min-width: 42px;
+    font-size: 14px;
+  }
+  .wizard .planFields .mobileJourneyTotal {
+    display: block;
+    margin: 0 0 10px;
+    padding: 8px 12px;
+    background: var(--sage);
+    color: var(--ink);
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  .step7 .planFields > p:not(.mobileJourneyTotal) {
+    margin-bottom: 16px;
+  }
+  .wizard .adjust {
+    grid-template-columns: 22px minmax(0, 1fr) auto 44px;
+    grid-template-areas: "number place counter remove";
+    gap: 6px;
+    min-height: 62px;
+    padding: 6px 0;
+    font-size: 16px;
+  }
+  .adjust small {
+    grid-area: number;
+    min-width: 0;
+  }
+  .adjustPlace {
+    grid-area: place;
+    line-height: 1.2;
+  }
+  .wizard .adjust .counter {
+    grid-area: counter;
+  }
+  .wizard .adjust .counter span {
+    min-width: 57px;
+  }
+  .wizard .adjust > button {
+    grid-area: remove;
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 22px;
+  }
+  .wizard .add {
+    margin: 12px 0 22px;
+    padding-inline: 12px;
+    border: var(--line);
+    border-radius: 8px;
+  }
+  .wizard .stop {
+    grid-template-columns: 62px minmax(0, 1fr) auto;
+    padding: 12px 0;
+    margin-bottom: 0;
+  }
+  .wizard .stop .pic {
+    aspect-ratio: 1;
+  }
+  .wizard .stop h3 {
+    margin-block: 4px;
+    font-size: 19px;
+  }
+  .wizard .reviewLine {
+    padding: 12px 0;
+    gap: 10px;
+  }
+  .wizard .reviewLine small {
+    margin-bottom: 6px;
+  }
+  .wizard .summary {
+    padding: 16px;
+    border: var(--line);
+    border-radius: 10px;
+    background: var(--sage);
+  }
+  .wizard .summary > .pic {
+    display: none;
+  }
+  .wizard .summary h2,
+  .wizard .summary h3 {
+    margin: 6px 0 8px;
+    font-size: 25px;
+  }
+  .wizard .summary > div {
+    margin: 7px 0;
+    font-size: 15px;
+  }
+  .wizard .summary p {
+    margin: 10px 0 0;
+    padding: 10px 0 4px;
+    font-size: 15px;
+  }
+  .wizard .summary .textAction {
+    margin: 0;
+    font-size: 15px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .wizard .consent {
+    margin: 14px 0;
+  }
+  .wizard .tick {
+    min-height: 44px;
+  }
+  .wizard .alert {
+    margin-block: 16px 6px;
+  }
+  .wizard .planActions {
+    position: sticky;
+    bottom: 0;
+    z-index: 3;
+    display: block;
+    margin-top: 18px;
+    background: var(--paper);
+  }
+  .wizard .planActions .alert {
+    margin: 0 0 6px;
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  .wizard .planNav {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    margin: 0;
+    padding: 8px 0 max(8px, env(safe-area-inset-bottom));
+    background: var(--paper);
+  }
+  .wizard .planNav .btn {
+    justify-content: space-between;
+    padding-inline: clamp(12px, 4vw, 24px);
+    font-size: 16px;
+  }
+}
+@media (max-width: 365px) {
+  .wizard .adjust {
+    grid-template-columns: 22px minmax(0, 1fr) 44px;
+    grid-template-areas: "number place remove" ". counter counter";
+  }
+  .wizard .adjust .counter {
+    justify-self: start;
   }
 }
 .resultBar select {

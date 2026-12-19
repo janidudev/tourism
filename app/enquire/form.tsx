@@ -274,7 +274,7 @@ export default function Form({
         {summary}
       </div>
       {trip && (
-        <>
+        <div className="planActions">
           {alert}
           <div className="planNav spread">
             <button type="button" disabled={pending} onClick={back}>
@@ -282,7 +282,7 @@ export default function Form({
             </button>
             {send}
           </div>
-        </>
+        </div>
       )}
     </form>
   );

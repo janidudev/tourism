@@ -383,6 +383,11 @@ function Wizard({
       <h1>
         <Title text={titles[step]} />
       </h1>
+      {step < 7 && (
+        <p className="mobilePlanStep">
+          Step {step + 1} of {stages.length}
+        </p>
+      )}
       {step < 7 && <p>{prompts[step]}</p>}
       {step === 6 ? (
         <Form
@@ -624,10 +629,15 @@ function Wizard({
                 <>
                   <h3>Adjust your stops</h3>
                   <p>Change the number of nights or add another place.</p>
+                  <p className="mobileJourneyTotal" aria-live="polite">
+                    {route.length} {route.length === 1 ? "stop" : "stops"}
+                    {" · "}
+                    {p.days} days · {p.days - 1} nights
+                  </p>
                   {route.map(({ name, nights }, i) => (
                     <div className="adjust" key={name}>
                       <small>{num(i + 1)}</small>
-                      {name}
+                      <span className="adjustPlace">{name}</span>
                       <Counter
                         label={name}
                         value={nights}
@@ -725,31 +735,33 @@ function Wizard({
               summary
             )}
           </div>
-          {error && (
-            <p className="alert" role="alert">
-              {error}
-            </p>
-          )}
-          <div className="planNav spread">
-            <button onClick={back}>←　 Back</button>
-            <button
-              className="btn"
-              onClick={() => go(step === 7 ? 5 : step + 1)}
-            >
-              {
-                [
-                  "Continue",
-                  "Continue",
-                  "Continue",
-                  "See my route",
-                  "Review trip",
-                  "Add contact details",
-                  "",
-                  "Review changes",
-                ][step]
-              }
-              <span>↗</span>
-            </button>
+          <div className="planActions">
+            {error && (
+              <p className="alert" role="alert">
+                {error}
+              </p>
+            )}
+            <div className="planNav spread">
+              <button onClick={back}>←　 Back</button>
+              <button
+                className="btn"
+                onClick={() => go(step === 7 ? 5 : step + 1)}
+              >
+                {
+                  [
+                    "Continue",
+                    "Continue",
+                    "Continue",
+                    "See my route",
+                    "Review trip",
+                    "Add contact details",
+                    "",
+                    "Review changes",
+                  ][step]
+                }
+                <span>↗</span>
+              </button>
+            </div>
           </div>
         </>
       )}

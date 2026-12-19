@@ -625,8 +625,8 @@ svg.circle {
 .portraits a:nth-child(3) img {
   object-position: 32%;
 }
-.portraits a:nth-child(4) img {
-  object-position: 64%;
+.portraits a[href="/destinations/yala"] img {
+  object-position: 18% center;
 }
 .fan [data-pos="1"] {
   padding-left: 3.7%;
