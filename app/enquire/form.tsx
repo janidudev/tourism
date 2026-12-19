@@ -110,10 +110,11 @@ export default function Form({
         throw new Error("Please wait a minute before trying again.");
       if (!response.ok) throw new Error();
       const receipt = await response.json();
-      if (receipt.id !== id) throw new Error();
+      if (receipt.id !== id || typeof receipt.demo !== "boolean")
+        throw new Error();
       sessionStorage.setItem(
         "seren-receipt",
-        JSON.stringify({ id, demo: receipt.demo }),
+        JSON.stringify({ id, demo: receipt.demo, showConfirmation: true }),
       );
       if (trip) {
         sessionStorage.removeItem("seren-trip-v1");

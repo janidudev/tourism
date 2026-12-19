@@ -154,6 +154,43 @@ textarea {
 .confirmation .actions {
   margin-top: 84px;
 }
+.enquirySuccess {
+  width: min(calc(100% - 32px), 520px);
+  max-height: calc(100dvh - 32px);
+  padding: clamp(24px, 6vw, 44px);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.enquirySuccessIcon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--sage);
+}
+.enquirySuccess h2 {
+  font-size: clamp(32px, 6vw, 43px);
+}
+.enquirySuccess p {
+  margin: 14px auto 20px;
+  font-size: 17px;
+}
+.enquirySuccessReference {
+  margin-bottom: 24px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--sage);
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+.enquirySuccess .btn {
+  display: inline-flex;
+  justify-content: center;
+  width: auto;
+  min-width: 124px;
+}
 .wizard {
   padding: 64px 0 76px;
 }

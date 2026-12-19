@@ -179,6 +179,11 @@ try {
   await el(".alert").waitFor();
   await el("button[type=submit]").click();
   await page.waitForURL("**/thank-you");
+  const confirmation = page.getByRole("dialog", { name: "Demo enquiry saved" });
+  await confirmation.waitFor();
+  assert.match(await confirmation.textContent(), new RegExp(id));
+  await confirmation.getByRole("button", { name: "Done" }).click();
+  await confirmation.waitFor({ state: "hidden" });
   await el(".reference").waitFor();
   assert.equal(await el(".reference").textContent(), "Reference" + id);
   assert.equal(

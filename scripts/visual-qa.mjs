@@ -83,6 +83,10 @@ async function prepare(i, p) {
     await p.check("[name=privacy]");
     await p.click("button[type=submit]");
     await p.waitForURL("**/thank-you");
+    await p
+      .getByRole("dialog", { name: "Demo enquiry saved" })
+      .getByRole("button", { name: "Done" })
+      .click();
     await p.waitForSelector(".reference");
   }
 }
