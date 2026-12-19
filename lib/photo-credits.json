@@ -1,0 +1,815 @@
+[
+  {
+    "src": "/assets/photography/heroes/sigiriya-rock-fortress-aerial.webp",
+    "title": "Aerial view of the Sigiriya rock fortress rising above a dense green forest",
+    "creator": "Dylan Shaw",
+    "source": "https://unsplash.com/photos/sigiriya-rock-fortress-in-sri-lanka-smUAKwMT8XA",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4000,
+    "originalHeight": 3000,
+    "originalBytes": 2662774,
+    "width": 2160,
+    "height": 1620,
+    "bytes": 755652,
+    "placements": [
+      "panorama"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/nuwara-eliya-tea-fields.webp",
+    "title": "Lush green tea plantation on a misty hillside",
+    "creator": "Erik Esly",
+    "source": "https://unsplash.com/photos/lush-green-tea-plantation-on-a-misty-hillside-ZWdrM9IBBIE",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 3837,
+    "originalHeight": 2832,
+    "originalBytes": 2398497,
+    "width": 1760,
+    "height": 1299,
+    "bytes": 420994,
+    "placements": [
+      "hills"
+    ]
+  },
+  {
+    "src": "/assets/photography/experiences/talawakelle-tea-harvest.webp",
+    "title": "woman picking up green plants in field during daytime",
+    "creator": "Asantha Abeysooriya",
+    "source": "https://unsplash.com/photos/woman-picking-up-green-plants-in-field-during-daytime-beNiTTa8Pp8",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6016,
+    "originalHeight": 4000,
+    "originalBytes": 3944959,
+    "width": 1760,
+    "height": 1170,
+    "bytes": 279804,
+    "placements": [
+      "tea"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/mirissa/mirissa-beach-at-sunset.webp",
+    "title": "An aerial view of a tropical beach and ocean",
+    "creator": "Sarmat Batagov",
+    "source": "https://unsplash.com/photos/an-aerial-view-of-a-tropical-beach-and-ocean-cuZbrYoimv8",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "originalBytes": 3043652,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 378522,
+    "placements": [
+      "sunset",
+      "mirissa-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/tangalle/silent-beach-tangalle.webp",
+    "title": "An aerial view of a sandy beach with palm trees and resort buildings",
+    "creator": "Yasintha Perera",
+    "source": "https://unsplash.com/photos/sandy-beach-with-palm-trees-resort-AEOSMV33w2A",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5464,
+    "originalHeight": 3640,
+    "originalBytes": 4617043,
+    "width": 1760,
+    "height": 1172,
+    "bytes": 323578,
+    "placements": [
+      "coast"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/tangalle/tangalle-rocky-coast.webp",
+    "title": "a view of the ocean from a rocky cliff",
+    "creator": "Wishwa Prabodha",
+    "source": "https://unsplash.com/photos/a-view-of-the-ocean-from-a-rocky-cliff-vn4k2N6cf3k",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "originalBytes": 2228340,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 319934,
+    "placements": [
+      "beach"
+    ]
+  },
+  {
+    "src": "/assets/photography/transport/ella-nine-arch-blue-train.webp",
+    "title": "A blue train crossing the Nine Arches Bridge in Ella, Sri Lanka",
+    "creator": "Hendrik Cornelissen",
+    "source": "https://unsplash.com/photos/blue-train-on-nine-arches-bridge-jpTT_SAU034",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5059,
+    "originalHeight": 3162,
+    "originalBytes": 4425768,
+    "width": 1760,
+    "height": 1100,
+    "bytes": 465598,
+    "placements": [
+      "home0"
+    ]
+  },
+  {
+    "src": "/assets/photography/wildlife/minneriya-elephants-feeding.webp",
+    "title": "2 elephants on green grass field during daytime",
+    "creator": "Udara Karunarathna",
+    "source": "https://unsplash.com/photos/2-elephants-on-green-grass-field-during-daytime-d8Lw4p8MVOg",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "originalBytes": 6978736,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 227818,
+    "placements": [
+      "home2"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/anuradhapura/ruwanweli-maha-seya-at-dusk.webp",
+    "title": "a large white building surrounded by trees on a sunny day",
+    "creator": "Ishan Kahapola Arachchi",
+    "source": "https://unsplash.com/photos/a-large-white-building-surrounded-by-trees-on-a-sunny-day-fQe-2x2YflU",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4032,
+    "originalHeight": 2268,
+    "originalBytes": 2766502,
+    "width": 1760,
+    "height": 990,
+    "bytes": 382688,
+    "placements": [
+      "home3"
+    ]
+  },
+  {
+    "src": "/assets/photography/accommodation/balapitiya-coastal-pool.webp",
+    "title": "a wooden deck with chairs and umbrellas next to a swimming pool",
+    "creator": "Dinuka Lankaloka",
+    "source": "https://unsplash.com/photos/a-wooden-deck-with-chairs-and-umbrellas-next-to-a-swimming-pool-KRezxB3pr5A",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6240,
+    "originalHeight": 4160,
+    "originalBytes": 3295185,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 242804,
+    "placements": [
+      "home4",
+      "villa"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/sigiriya/sigiriya-from-pidurangala.webp",
+    "title": "Sigiriya from Pidurangala 2023.jpg",
+    "creator": "Zarniwoop und Zarquon",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_from_Pidurangala_2023.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 4003,
+    "originalHeight": 6014,
+    "originalBytes": 7778108,
+    "width": 1171,
+    "height": 1760,
+    "bytes": 219898,
+    "placements": [
+      "home5"
+    ]
+  },
+  {
+    "src": "/assets/photography/transport/nine-arch-ella-blue-train.webp",
+    "title": "blue train on focus photography",
+    "creator": "Yves Alarie",
+    "source": "https://unsplash.com/photos/blue-train-on-focus-photography-3R50kTNBKiE",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "originalBytes": 7274036,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 794764,
+    "placements": [
+      "home6"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/galle/galle-fort-lighthouse-portrait.webp",
+    "title": "Galle-Phare (2).jpg",
+    "creator": "Ji-Elle",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle-Phare_(2).jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "originalWidth": 3240,
+    "originalHeight": 4320,
+    "originalBytes": 4529671,
+    "width": 1320,
+    "height": 1760,
+    "bytes": 335110,
+    "placements": [
+      "home7"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/mirissa/mirissa-coconut-tree-hill.webp",
+    "title": "palm trees on beach shore during daytime",
+    "creator": "Dinuka Lankaloka",
+    "source": "https://unsplash.com/photos/palm-trees-on-beach-shore-during-daytime-iduEaeBB_rQ",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4000,
+    "originalHeight": 3000,
+    "originalBytes": 3486721,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 467752,
+    "placements": [
+      "palms"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/nuwara-eliya/generals-house-nuwara-eliya.webp",
+    "title": "202005.nrel.jpg",
+    "creator": "Annelicious i",
+    "source": "https://commons.wikimedia.org/wiki/File:202005.nrel.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 1108,
+    "originalHeight": 803,
+    "originalBytes": 549084,
+    "width": 1108,
+    "height": 803,
+    "bytes": 122402,
+    "placements": [
+      "bungalow"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/sigiriya/sigiriya-rock-face.webp",
+    "title": "A large rock formation with trees on top",
+    "creator": "Abdelrahman Sarayreh",
+    "source": "https://unsplash.com/photos/a-large-rock-formation-with-trees-on-top-0O3R0akqtTE",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6720,
+    "originalHeight": 4480,
+    "originalBytes": 5091907,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 267600,
+    "placements": [
+      "rock"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/galle/galle-lighthouse-at-dusk.webp",
+    "title": "white lighthouse",
+    "creator": "Hendrik Cornelissen",
+    "source": "https://unsplash.com/photos/white-lighthouse-svZvPZ54uBI",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5881,
+    "originalHeight": 2720,
+    "originalBytes": 3605389,
+    "width": 1760,
+    "height": 814,
+    "bytes": 124182,
+    "placements": [
+      "lighthouse"
+    ]
+  },
+  {
+    "src": "/assets/photography/accommodation/ella-tea-estate-resort.webp",
+    "title": "98 Acres Resort & Spa.jpg",
+    "creator": "briandemel",
+    "source": "https://commons.wikimedia.org/wiki/File:98_Acres_Resort_%26_Spa.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "originalBytes": 4555456,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 566062,
+    "placements": [
+      "home10"
+    ]
+  },
+  {
+    "src": "/assets/photography/transport/train-window-ella.webp",
+    "title": "green grasses",
+    "creator": "Yves Alarie",
+    "source": "https://unsplash.com/photos/green-grasses-OkeHq_eD4Z4",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "originalBytes": 6419196,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 335228,
+    "placements": [
+      "home12"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/galle/galle-dutch-fort-street.webp",
+    "title": "people gathering on street near house",
+    "creator": "Chathura indika",
+    "source": "https://unsplash.com/photos/people-gathering-on-street-near-house-LAj-XlHP6Rs",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4802,
+    "originalHeight": 2996,
+    "originalBytes": 3375995,
+    "width": 1760,
+    "height": 1098,
+    "bytes": 216792,
+    "placements": [
+      "home13"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/anuradhapura/ruwanweli-maha-seya-dusk.webp",
+    "title": "a white building with a dome and trees in the foreground",
+    "creator": "Chathura Anuradha Subasinghe",
+    "source": "https://unsplash.com/photos/a-white-building-with-a-dome-and-trees-in-the-foreground-_M4yPHONK58",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5472,
+    "originalHeight": 3648,
+    "originalBytes": 4285019,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 159064,
+    "placements": [
+      "stupa"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/polonnaruwa/gal-vihara-seated-buddha.webp",
+    "title": "Gal Viharaya 02.jpg",
+    "creator": "Bernard Gagnon",
+    "source": "https://commons.wikimedia.org/wiki/File:Gal_Viharaya_02.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "originalWidth": 2250,
+    "originalHeight": 1825,
+    "originalBytes": 2389570,
+    "width": 1760,
+    "height": 1428,
+    "bytes": 454328,
+    "placements": [
+      "buddha"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/polonnaruwa/polonnaruwa-ancient-city.webp",
+    "title": "a large stone structure with a statue on top of it",
+    "creator": "Birendra Padmaperuma",
+    "source": "https://unsplash.com/photos/a-large-stone-structure-with-a-statue-on-top-of-it-NjELNF_q4UY",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5200,
+    "originalHeight": 4160,
+    "originalBytes": 4522733,
+    "width": 1760,
+    "height": 1408,
+    "bytes": 367976,
+    "placements": [
+      "ruins"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/kandy/temple-of-the-tooth-kandy.webp",
+    "title": "a white building with a gold roof with Temple of the Tooth in the background",
+    "creator": "Chathura Anuradha Subasinghe",
+    "source": "https://unsplash.com/photos/a-white-building-with-a-gold-roof-with-temple-of-the-tooth-in-the-background-40uQmE9Zq8g",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6240,
+    "originalHeight": 4160,
+    "originalBytes": 6495916,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 247020,
+    "placements": [
+      "temple"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/galle/galle-fort-ramparts.webp",
+    "title": "a group of people walking on a sidewalk next to a body of water",
+    "creator": "Nilanka Kariyawasam",
+    "source": "https://unsplash.com/photos/a-group-of-people-walking-on-a-sidewalk-next-to-a-body-of-water-jh-y6AONhF8",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 5301,
+    "originalHeight": 3534,
+    "originalBytes": 3645654,
+    "width": 1760,
+    "height": 1174,
+    "bytes": 312342,
+    "placements": [
+      "lane"
+    ]
+  },
+  {
+    "src": "/assets/photography/wildlife/minneriya-elephant-gathering.webp",
+    "title": "Elephants gather for water in the plains at Minneriya National Park in Sri Lanka. It is one of the largest gathering of - Flickr - Al Jazeera English.jpg",
+    "creator": "Al Jazeera English",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephants_gather_for_water_in_the_plains_at_Minneriya_National_Park_in_Sri_Lanka._It_is_one_of_the_largest_gathering_of_-_Flickr_-_Al_Jazeera_English.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "originalWidth": 5616,
+    "originalHeight": 3744,
+    "originalBytes": 5966372,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 63800,
+    "placements": [
+      "reservoir"
+    ]
+  },
+  {
+    "src": "/assets/photography/wildlife/yala-national-park-safari-jeeps.webp",
+    "title": "Safari - Yala NP.jpg",
+    "creator": "Dan arndt",
+    "source": "https://commons.wikimedia.org/wiki/File:Safari_-_Yala_NP.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 4592,
+    "originalHeight": 3056,
+    "originalBytes": 4587143,
+    "width": 1760,
+    "height": 1171,
+    "bytes": 187078,
+    "placements": [
+      "jeep"
+    ]
+  },
+  {
+    "src": "/assets/photography/wildlife/yala-wild-elephant-herd.webp",
+    "title": "Elephant Herd Yala National Park.jpg",
+    "creator": "Adbar",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephant_Herd_Yala_National_Park.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "originalWidth": 3872,
+    "originalHeight": 2592,
+    "originalBytes": 7138446,
+    "width": 1760,
+    "height": 1178,
+    "bytes": 617658,
+    "placements": [
+      "herd",
+      "yala-herd"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/yala/yala-sri-lankan-leopard.webp",
+    "title": "Sri-lankan-leopard-yala-casey-klebba.jpg",
+    "creator": "Casey Klebba",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri-lankan-leopard-yala-casey-klebba.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 6748,
+    "originalHeight": 4501,
+    "originalBytes": 17503894,
+    "width": 1760,
+    "height": 1174,
+    "bytes": 349798,
+    "placements": [
+      "leopard"
+    ]
+  },
+  {
+    "src": "/assets/photography/transport/nine-arch-bridge-ella.webp",
+    "title": "A Train Crosses The Nine Arches Bridge (243270425).jpeg",
+    "creator": "Angshuman Chatterjee",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Train_Crosses_The_Nine_Arches_Bridge_(243270425).jpeg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "originalWidth": 2048,
+    "originalHeight": 1365,
+    "originalBytes": 1781487,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 782988,
+    "placements": [
+      "rail"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/ella/ella-little-adams-peak-view.webp",
+    "title": "green and brown mountains under blue sky during daytime",
+    "creator": "Tom Nicholson",
+    "source": "https://unsplash.com/photos/green-and-brown-mountains-under-blue-sky-during-daytime-tjrJCBj1fs4",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 4608,
+    "originalHeight": 3072,
+    "originalBytes": 2655703,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 263424,
+    "placements": [
+      "ridge"
+    ]
+  },
+  {
+    "src": "/assets/photography/wildlife/sri-lankan-leopard-tree-branch.webp",
+    "title": "Sri Lankan Leopard Stealthily Prowling on Tree Branch",
+    "creator": "Rajee Kumar",
+    "source": "https://www.pexels.com/photo/sri-lankan-leopard-stealthily-prowling-on-tree-branch-33130315/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 3600,
+    "originalHeight": 2400,
+    "originalBytes": 1894728,
+    "width": 1760,
+    "height": 1173,
+    "bytes": 368040,
+    "placements": [
+      "wildlife-leopard"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/sigiriya/sigiriya-royal-water-gardens.webp",
+    "title": "Sigiriya garden from top.jpg",
+    "creator": "Chamal N",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_garden_from_top.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "originalWidth": 1598,
+    "originalHeight": 1091,
+    "originalBytes": 803393,
+    "width": 1598,
+    "height": 1091,
+    "bytes": 398814,
+    "placements": [
+      "sigiriya-gardens"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/galle/galle-fort-from-above.webp",
+    "title": "aerial view of city near sea during daytime",
+    "creator": "Oliver Frsh",
+    "source": "https://unsplash.com/photos/aerial-view-of-city-near-sea-during-daytime-EBxsNaN0mig",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 3837,
+    "originalHeight": 2565,
+    "originalBytes": 1569115,
+    "width": 1760,
+    "height": 1177,
+    "bytes": 219018,
+    "placements": [
+      "galle-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/kandy/kandy-lake-and-temple-precinct.webp",
+    "title": "white and brown concrete building near body of water during daytime",
+    "creator": "Ceynic | Outdoor Adventures",
+    "source": "https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-during-daytime-xDGZHExSdq4",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 3264,
+    "originalHeight": 2448,
+    "originalBytes": 2773137,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 561654,
+    "placements": [
+      "kandy-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/anuradhapura/abhayagiri-stupa.webp",
+    "title": "Abhayagiri Stupa in ancient Anuradhapura Kingdom, Sri Lanka.jpg",
+    "creator": "Indrajith Withanage",
+    "source": "https://commons.wikimedia.org/wiki/File:Abhayagiri_Stupa_in_ancient_Anuradhapura_Kingdom,_Sri_Lanka.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalWidth": 4160,
+    "originalHeight": 3120,
+    "originalBytes": 4381200,
+    "width": 1760,
+    "height": 1320,
+    "bytes": 335470,
+    "placements": [
+      "anuradhapura-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/polonnaruwa/hetadage-polonnaruwa.webp",
+    "title": "a building with pillars and stairs",
+    "creator": "රත්න දීපය - Rathna Deepaya",
+    "source": "https://unsplash.com/photos/a-building-with-pillars-and-stairs-rzMaT4knr_k",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 6949,
+    "originalHeight": 3908,
+    "originalBytes": 3942820,
+    "width": 1760,
+    "height": 990,
+    "bytes": 247850,
+    "placements": [
+      "polonnaruwa-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/destinations/tangalle/goyambokka-beach.webp",
+    "title": "Goyambokka Beach, Tangalle, Sri Lanka.jpg",
+    "creator": "Satdeep Gill",
+    "source": "https://commons.wikimedia.org/wiki/File:Goyambokka_Beach,_Tangalle,_Sri_Lanka.jpg",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "originalWidth": 7952,
+    "originalHeight": 4472,
+    "originalBytes": 27001109,
+    "width": 1760,
+    "height": 990,
+    "bytes": 273428,
+    "placements": [
+      "tangalle-gallery"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/misty-sigiriya-rock-at-sunrise-in-sri-lanka.webp",
+    "title": "Misty Sigiriya Rock at Sunrise in Sri Lanka",
+    "creator": "Marina Zvada",
+    "source": "https://www.pexels.com/photo/misty-sigiriya-rock-at-sunrise-in-sri-lanka-35606850/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "originalBytes": 3492621,
+    "width": 1050,
+    "height": 1400,
+    "bytes": 93962,
+    "placements": [
+      "mobileSigiriya"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/green-tree-on-mountain.webp",
+    "title": "Green Tree on Mountain",
+    "creator": "Atlantic Ambience",
+    "source": "https://www.pexels.com/photo/green-tree-on-mountain-321570/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 4256,
+    "originalHeight": 2832,
+    "originalBytes": 2637598,
+    "width": 960,
+    "height": 639,
+    "bytes": 156670,
+    "placements": [
+      "mobileTeaHills"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/scenic-view-of-galle-fort-lighthouse-in-sri-lanka.webp",
+    "title": "Scenic View of Galle Fort Lighthouse in Sri Lanka",
+    "creator": "Orkhan Sweden",
+    "source": "https://www.pexels.com/photo/scenic-view-of-galle-fort-lighthouse-in-sri-lanka-37546158/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 2547,
+    "originalHeight": 3377,
+    "originalBytes": 1104289,
+    "width": 960,
+    "height": 1273,
+    "bytes": 179032,
+    "placements": [
+      "aboutGalle"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/galle-lighthouse-surrounded-by-tropical-palms.webp",
+    "title": "Galle Lighthouse Surrounded by Tropical Palms",
+    "creator": "Sergei Gussev",
+    "source": "https://www.pexels.com/photo/galle-lighthouse-surrounded-by-tropical-palms-35918819/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "originalBytes": 2399859,
+    "width": 960,
+    "height": 1280,
+    "bytes": 256228,
+    "placements": [
+      "mobileAboutGalle"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/nine-arch-bridge-in-demodara-sri-lanka.webp",
+    "title": "Nine Arch Bridge in Demodara, Sri Lanka",
+    "creator": "Domenico Bertazzo",
+    "source": "https://www.pexels.com/photo/nine-arch-bridge-in-demodara-sri-lanka-4769075/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "originalBytes": 3922633,
+    "width": 1050,
+    "height": 700,
+    "bytes": 140190,
+    "placements": [
+      "mobileTrain"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/smiling-woman-working-on-rural-field.webp",
+    "title": "Smiling Woman Working on Rural Field",
+    "creator": "Sanjeewa Jayarathne",
+    "source": "https://www.pexels.com/photo/smiling-woman-working-on-rural-field-23506595/",
+    "platform": "Pexels",
+    "license": "Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "originalWidth": 2432,
+    "originalHeight": 3648,
+    "originalBytes": 1113525,
+    "width": 880,
+    "height": 1320,
+    "bytes": 169968,
+    "placements": [
+      "mobileExperience"
+    ]
+  },
+  {
+    "src": "/assets/photography/heroes/silent-beach-tangalle-sri-lanka.webp",
+    "title": "Silent Beach, Tangalle, Sri Lanka",
+    "creator": "sander traa",
+    "source": "https://unsplash.com/photos/an-aerial-view-of-a-beach-with-palm-trees-1o7pJiKm8Io",
+    "platform": "Unsplash",
+    "license": "Unsplash",
+    "licenseUrl": "https://unsplash.com/license",
+    "originalWidth": 3024,
+    "originalHeight": 4032,
+    "originalBytes": 2933119,
+    "width": 1050,
+    "height": 1400,
+    "bytes": 197182,
+    "placements": [
+      "mobileTangalle"
+    ]
+  }
+]

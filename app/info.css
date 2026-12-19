@@ -1,0 +1,127 @@
+.plain {
+  padding-top: 72px;
+}
+.plain h1,
+.lost h1 {
+  font-size: clamp(42px, 4.65vw, 67px);
+}
+.plain > p {
+  margin-top: 40px;
+  font-size: 18px;
+}
+.policy,
+.reading {
+  border-top: var(--line);
+  margin: 54px 0 112px;
+  padding-top: 84px;
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 40px;
+}
+.contents {
+  align-self: start;
+  position: sticky;
+  top: 30px;
+  font-size: 18px;
+}
+.contents small {
+  margin-bottom: 32px;
+}
+.contents a {
+  display: block;
+  padding: 12px 0;
+}
+.policy section {
+  max-width: 650px;
+  min-height: 198px;
+  margin-bottom: 18px;
+}
+.policy h2 {
+  font-size: 34px;
+  margin-bottom: 24px;
+}
+.policy .btn {
+  margin-top: 8px;
+}
+.stories .pic {
+  aspect-ratio: 2.74;
+  margin: 78px 0 90px;
+}
+.stories h2 {
+  font-size: 46px;
+}
+.stories p {
+  max-width: 490px;
+  margin-bottom: 92px;
+}
+.stories {
+  padding-bottom: 130px;
+}
+.faqList {
+  padding: 110px 0 70px;
+}
+.faqList .questions {
+  padding-block: 46px;
+}
+.faqList details p {
+  max-width: 590px;
+}
+.lost {
+  padding: 70px 0 130px;
+}
+.lost .pic {
+  aspect-ratio: 0.88;
+}
+.lost h1 {
+  margin: 52px 0 36px;
+}
+.lost p {
+  max-width: 460px;
+  font-size: 22px;
+}
+.lost .actions {
+  margin: 104px 0 42px;
+}
+@media (max-width: 740px) {
+  .plain {
+    padding-top: 45px;
+  }
+  .policy,
+  .reading {
+    grid-template-columns: 1fr;
+    margin: 42px 0 64px;
+    padding-top: 40px;
+  }
+  .policy section {
+    min-height: 0;
+    margin-bottom: 40px;
+  }
+  .contents {
+    position: static;
+  }
+  .stories .pic {
+    aspect-ratio: 1.5;
+    margin: 42px 0;
+  }
+  .stories p,
+  .lost .actions,
+  .lost h1 {
+    margin: 28px 0;
+  }
+  .faqList,
+  .lost,
+  .stories {
+    padding-block: 42px;
+  }
+  .faqList .questions {
+    padding-block: 28px;
+  }
+}
+@media (min-width: 1025px) {
+  .faqList {
+    padding: 93px 0 60px;
+  }
+  .faqList .questions {
+    padding-block: 42px;
+  }
+}

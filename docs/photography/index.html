@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Photography review | Seren Isle Tours</title>
+  <link rel="stylesheet" href="/gallery.css">
+  <script type="module" src="/gallery.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <p class="brand">Seren Isle Tours · Image library</p>
+      <h1>Photography approval</h1>
+      <p>Compare existing photography with licensed candidates. Approvals and alternatives are saved to a local JSON file.</p>
+      <div id="counts" aria-live="polite"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="filters">
+      <label>Find a subject <input id="search" type="search" placeholder="Sigiriya, train, wildlife…"></label>
+      <label>Group by <select id="group"><option value="category">Photography category</option><option value="page">Website page</option></select></label>
+      <label>Show <select id="filter"><option value="">All categories</option></select></label>
+      <label>Review status <select id="status"><option value="">Any status</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="alternative">Alternative requested</option></select></label>
+    </div>
+    <div class="toolbar"><p id="feedback" role="status"></p><a href="/APPROVED_IMAGES.json" download>Download approval JSON</a></div>
+    <div id="results"></div>
+  </main>
+</body>
+</html>

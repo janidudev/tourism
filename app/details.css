@@ -1,0 +1,620 @@
+.tabLine {
+  border-bottom: var(--line);
+}
+.tabLine nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  overflow: auto;
+  white-space: nowrap;
+  font-size: 19px;
+}
+.tabLine a {
+  padding: 38px 0 21px;
+  flex: none;
+}
+.tabLine a:last-child {
+  margin-left: 5%;
+}
+.tabLine a[aria-current] {
+  border-bottom: 2px solid;
+}
+.journey {
+  padding-top: 76px;
+}
+.journey aside {
+  padding: 36px 40px 44px;
+  border-radius: var(--radius);
+  width: 35.5%;
+}
+.journey aside h3 {
+  margin: 24px 0 36px;
+}
+#overview {
+  align-items: start;
+}
+#overview section {
+  max-width: 590px;
+}
+#overview h2,
+.placeDetail h2,
+.overview h2 {
+  margin: 20px 0 24px;
+}
+#overview p,
+.placeDetail > .two p,
+.overview p {
+  font-size: 21px;
+  max-width: 550px;
+}
+#itinerary {
+  display: grid;
+  grid-template-columns: 1.44fr 1fr;
+  gap: 80px;
+  margin: 86px auto 76px;
+}
+#itinerary .spread {
+  margin-bottom: 32px;
+  align-items: baseline;
+}
+#itinerary .spread button {
+  font-size: 18px;
+  min-height: 44px;
+}
+.day {
+  border-top: var(--line);
+}
+.day:last-child {
+  border-bottom: var(--line);
+}
+.day button {
+  display: grid;
+  align-items: baseline;
+  grid-template-columns: 19% 1fr 32px;
+  width: 100%;
+  text-align: left;
+  font-size: 22px;
+  padding: 17px 0 26px;
+}
+.day p {
+  margin: -10px 0 42px 19%;
+  font-size: 18px;
+  max-width: 455px;
+}
+.journey .map {
+  align-self: start;
+  margin-top: 92px;
+  width: 100%;
+  padding: 34px 32px 28px;
+}
+.map svg {
+  display: block;
+  width: 92%;
+  margin: 28px auto;
+}
+.map .routeMapHalo,
+.map .routeMapLine {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.routeMapHalo {
+  stroke: var(--paper);
+  stroke-width: 8;
+}
+.routeMapLine {
+  stroke: #245c49;
+  stroke-width: 4;
+}
+.routeMapMarker circle {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 2;
+}
+.routeMapMarker text {
+  fill: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+.routeMapStops {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 18px;
+  padding-inline-start: 22px;
+  font-size: 16px;
+}
+.map .routeMapStops a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.routeMapStops + p {
+  margin-top: 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .routeMapEntered :is(.routeMapHalo, .routeMapLine) {
+    stroke-dasharray: 1 1;
+    animation: drawTourRoute 2.2s ease-out both;
+  }
+}
+@keyframes drawTourRoute {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.map p {
+  font-size: 16px;
+}
+#stays h2,
+.placeDetail .split h2 {
+  font-size: 46px;
+}
+#stays p {
+  margin-top: 32px;
+  max-width: 500px;
+  font-size: 21px;
+}
+#stays .pic {
+  aspect-ratio: 2.05;
+}
+#inclusions {
+  margin: 46px auto 14px;
+}
+#inclusions > div {
+  border-top: var(--line);
+  padding-top: 30px;
+}
+#inclusions ul {
+  padding: 24px 0 0 28px;
+  line-height: 2.1;
+  font-size: 19px;
+}
+#inclusions > div + div ul {
+  list-style-type: "−　";
+}
+.gallery {
+  padding-top: 80px;
+}
+.gallery > .spread {
+  margin-bottom: 20px;
+}
+.photoControls {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+.photoControls span {
+  margin-right: 14px;
+}
+.photoControls button,
+dialog button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+.galleryRow {
+  display: grid;
+  grid-template-columns: 1.52fr 1fr 1fr;
+  gap: 16px;
+}
+.galleryRow:has(> button:nth-child(2):last-child) {
+  grid-template-columns: 1fr 1fr;
+}
+.galleryRow .pic {
+  height: clamp(170px, 21.5vw, 310px);
+  aspect-ratio: auto;
+}
+dialog {
+  margin: auto;
+  background: var(--paper);
+  border: 0;
+  border-radius: 16px;
+  padding: 14px 24px 20px;
+  color: var(--ink);
+  width: min(94%, 1040px);
+}
+dialog::backdrop {
+  background: #051813cc;
+}
+dialog .pic {
+  margin: 14px 0;
+  aspect-ratio: auto;
+  height: 62dvh;
+  background: none;
+}
+dialog .pic img {
+  object-fit: contain;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+#questions .questions {
+  padding: 65px 0;
+}
+.related {
+  padding-bottom: 90px;
+}
+.related h2 {
+  margin-bottom: 34px;
+}
+.related .spread {
+  font-size: 25px;
+}
+#enquiry {
+  padding: 64px 0 40px;
+}
+#enquiry .split {
+  grid-template-columns: 0.77fr 1fr;
+  align-items: start;
+}
+#enquiry h2 {
+  line-height: 1.35;
+  font-size: 48px;
+  margin: 22px 0;
+}
+#enquiry p {
+  max-width: 380px;
+}
+#enquiry .two {
+  gap: 20px;
+}
+#enquiry .actions span {
+  font-size: 16px;
+}
+.placeDetail {
+  padding: 94px 0 110px;
+}
+.placeDetail .split {
+  margin-top: 126px;
+}
+.placeDetail .pic,
+.overview .pic {
+  aspect-ratio: 1.55;
+}
+.steps {
+  padding: 0;
+  list-style: none;
+  margin-top: 40px;
+}
+.steps li {
+  display: flex;
+  align-items: baseline;
+  gap: 40px;
+  padding: 22px 0 33px;
+  border-top: var(--line);
+  font-size: 23px;
+}
+.practical {
+  padding: 64px 0 80px;
+}
+.practical h3 {
+  margin-top: 32px;
+  font-size: 31px;
+  max-width: 436px;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+.practical p {
+  margin-top: 32px;
+  max-width: 450px;
+  color: var(--ink);
+}
+.pairs {
+  padding: 66px 0 100px;
+}
+.pairs h2 {
+  font-size: 50px;
+  margin-bottom: 48px;
+}
+.pairs .pic {
+  aspect-ratio: 2.1;
+}
+.pairs .spread {
+  font-size: 32px;
+  margin: 20px 0 12px;
+}
+.pairs small {
+  margin-top: 30px;
+}
+.overview {
+  padding: 104px 0;
+}
+.overview .btn {
+  margin-top: 62px;
+}
+.long h1 {
+  font-size: clamp(40px, 5.15vw, 74px);
+}
+.expect {
+  padding: 74px 0 44px;
+}
+.expect p {
+  margin-top: 42px;
+  max-width: 405px;
+}
+.expect .steps {
+  margin: 0;
+}
+.expect li {
+  min-height: 115px;
+}
+.pairing {
+  padding: 78px 0 110px;
+}
+.pairing .featureRow {
+  grid-template-columns: 0.96fr 1fr;
+  gap: 76px;
+  padding: 0;
+}
+.pairing .pic {
+  aspect-ratio: 1.76;
+}
+.pairing p {
+  font-size: 19px;
+}
+.article {
+  padding-top: 76px;
+}
+.article h1 {
+  font-size: clamp(44px, 5.35vw, 77px);
+  margin-top: 44px;
+}
+.article > p {
+  margin: 40px 0 48px;
+  font-size: 24px;
+  max-width: 850px;
+}
+.article > p + p {
+  font-size: 18px;
+  margin: 0 0 50px;
+}
+.article > .pic {
+  aspect-ratio: 2.32;
+}
+.article .reading {
+  grid-template-columns: 28.5% 1fr;
+  border: 0;
+  padding: 0;
+  margin: 106px 0 0;
+}
+.reading section {
+  margin-bottom: 62px;
+}
+.reading h2 {
+  font-size: 41px;
+  margin-bottom: 34px;
+}
+.reading p {
+  font-size: 23px;
+  max-width: 735px;
+  color: var(--ink);
+}
+.reading .pic {
+  aspect-ratio: 2.12;
+  margin: 68px 26px 0 0;
+}
+.article + .pairing {
+  margin-top: 38px;
+  padding: 96px 0 30px;
+  border-top: var(--line);
+}
+@media (max-width: 1024px) {
+  #itinerary {
+    gap: 30px;
+    grid-template-columns: 1.35fr 1fr;
+  }
+  .day button {
+    grid-template-columns: 24% 1fr 20px;
+    font-size: 19px;
+  }
+  .day p {
+    margin-left: 24%;
+  }
+  .journey aside,
+  .journey .map {
+    padding: 20px;
+  }
+  .journey aside {
+    width: 42%;
+  }
+  #overview section {
+    width: 54%;
+  }
+  .steps li {
+    font-size: 20px;
+    gap: 20px;
+  }
+  .placeDetail .split {
+    margin-top: 58px;
+  }
+  .pairing .featureRow {
+    gap: 35px;
+  }
+  .reading p {
+    font-size: 20px;
+  }
+}
+@media (max-width: 740px) {
+  .tabLine nav {
+    font-size: 16px;
+  }
+  .tabLine a {
+    padding: 18px 0;
+  }
+  .journey,
+  .article,
+  .gallery {
+    padding-top: 46px;
+  }
+  #overview {
+    display: grid;
+  }
+  #overview section,
+  .journey aside {
+    width: 100%;
+  }
+  #overview p,
+  .placeDetail > .two p,
+  .overview p,
+  #stays p,
+  .article > p,
+  .reading p {
+    font-size: 18px;
+  }
+  #itinerary {
+    grid-template-columns: 1fr;
+    margin-block: 52px;
+  }
+  .journey .map {
+    margin: 0;
+  }
+  .map svg {
+    max-height: 360px;
+  }
+  .day small {
+    font-size: 11px;
+  }
+  .day button {
+    font-size: 18px;
+  }
+  #itinerary .spread {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  #stays h2,
+  .placeDetail .split h2,
+  .pairs h2,
+  #enquiry h2,
+  .reading h2 {
+    font-size: 36px;
+  }
+  #inclusions ul {
+    font-size: 16px;
+  }
+  .galleryRow {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .galleryRow:has(> button:nth-child(3)) button:first-child {
+    grid-column: span 2;
+  }
+  .galleryRow .pic {
+    height: 31vw;
+  }
+  .galleryRow:has(> button:nth-child(3)) button:first-child .pic {
+    height: 54vw;
+  }
+  .gallery > .spread {
+    gap: 0;
+  }
+  .photoControls {
+    font-size: 13px;
+  }
+  .photoControls span {
+    margin: 0;
+  }
+  #enquiry .split,
+  .pairing .featureRow,
+  .article .reading {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .related,
+  .practical,
+  .placeDetail,
+  .overview,
+  .expect,
+  .pairing,
+  .article + .pairing {
+    padding-block: 48px;
+  }
+  .pairing + .related {
+    padding-top: 10px;
+  }
+  .expect li {
+    min-height: 0;
+  }
+  .overview .btn,
+  .steps,
+  .article .reading {
+    margin-top: 30px;
+  }
+  .reading .pic {
+    margin: 34px 0 0;
+  }
+  .reading section {
+    margin-bottom: 38px;
+  }
+  .article > .pic {
+    aspect-ratio: 1.45;
+  }
+  .article > p + p {
+    font-size: 15px;
+  }
+  .pairs .spread {
+    font-size: 26px;
+  }
+}
+.routeText:before {
+  content: "　　/　　";
+}
+.map svg {
+  max-height: 365px;
+}
+.journey .map {
+  padding-bottom: 24px;
+}
+@media (min-width: 1025px) {
+  .day:not(:first-of-type) p {
+    padding-bottom: 21px;
+  }
+  .day p {
+    margin-left: 19%;
+    max-width: 422px;
+  }
+  .day button {
+    padding-bottom: 28px;
+  }
+  .practical {
+    min-height: 290px;
+  }
+  .practical h3 {
+    max-width: 422px;
+  }
+  .placeDetail > .two p {
+    max-width: 526px;
+  }
+  .banner.long {
+    min-height: 532px;
+  }
+  #enquiry {
+    padding-bottom: 26px;
+  }
+  .gallery {
+    padding-top: 86px;
+  }
+  .gallery > .spread {
+    margin-bottom: 19px;
+  }
+  #questions .questions {
+    padding-bottom: 54px;
+  }
+}
+@media (max-width: 740px) {
+  .routeText {
+    display: block;
+    margin-top: 6px;
+  }
+  .routeText:before {
+    content: none;
+  }
+}
+.map svg a:hover text,
+#overview p a:hover {
+  text-decoration: underline;
+}

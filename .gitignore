@@ -1,0 +1,14 @@
+.next/
+node_modules/
+.env*
+!.env.example
+*.sqlite*
+*.tsbuildinfo
+next-env.d.ts
+
+.qa/
+/photography-originals/
+/public/Images/
+/public/Seren-Isle-Desktop-UI/
+/docs/screenshots/
+/docs/photography/previews/

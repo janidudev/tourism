@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "decisions": {
+    "panorama": {
+      "approvedCandidate": "u12-0",
+      "candidates": {
+        "pex34128249": {
+          "status": "rejected",
+          "note": "",
+          "updatedAt": "2026-12-19T00:35:21.270Z"
+        },
+        "u12-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:35:25.892Z"
+        }
+      },
+      "alternative": null
+    },
+    "hills": {
+      "approvedCandidate": "u6-1",
+      "candidates": {
+        "u6-1": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:35:55.348Z"
+        }
+      },
+      "alternative": null
+    },
+    "tea": {
+      "approvedCandidate": "u13-6",
+      "candidates": {
+        "u13-6": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:15.660Z"
+        }
+      },
+      "alternative": null
+    },
+    "sunset": {
+      "approvedCandidate": "u2-3",
+      "candidates": {
+        "u2-3": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:10.372Z"
+        }
+      },
+      "alternative": null
+    },
+    "coast": {
+      "approvedCandidate": "u1-11",
+      "candidates": {
+        "u1-11": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:22.413Z"
+        }
+      },
+      "alternative": null
+    },
+    "beach": {
+      "approvedCandidate": "u1-2",
+      "candidates": {
+        "u1-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:36.476Z"
+        }
+      },
+      "alternative": null
+    },
+    "home0": {
+      "approvedCandidate": "u5-0",
+      "candidates": {
+        "u5-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:44.776Z"
+        }
+      },
+      "alternative": null
+    },
+    "home2": {
+      "approvedCandidate": "u11-2",
+      "candidates": {
+        "u11-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:53.117Z"
+        }
+      },
+      "alternative": null
+    },
+    "home3": {
+      "approvedCandidate": "u3-4",
+      "candidates": {
+        "u3-4": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:36:59.588Z"
+        }
+      },
+      "alternative": null
+    },
+    "home4": {
+      "approvedCandidate": "u9-5",
+      "candidates": {
+        "u9-5": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:05.812Z"
+        }
+      },
+      "alternative": null
+    },
+    "home5": {
+      "approvedCandidate": "0-2",
+      "candidates": {
+        "0-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:26.740Z"
+        }
+      },
+      "alternative": null
+    },
+    "home6": {
+      "approvedCandidate": "u18-5",
+      "candidates": {
+        "u18-5": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:33.068Z"
+        }
+      },
+      "alternative": null
+    },
+    "home7": {
+      "approvedCandidate": "30-12",
+      "candidates": {
+        "30-12": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:38.492Z"
+        }
+      },
+      "alternative": null
+    },
+    "palms": {
+      "approvedCandidate": "u2-0",
+      "candidates": {
+        "u2-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:40.484Z"
+        }
+      },
+      "alternative": null
+    },
+    "bungalow": {
+      "approvedCandidate": "q43-6",
+      "candidates": {
+        "q43-6": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:46.845Z"
+        }
+      },
+      "alternative": null
+    },
+    "rock": {
+      "approvedCandidate": "u12-10",
+      "candidates": {
+        "u12-10": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:53.555Z"
+        }
+      },
+      "alternative": null
+    },
+    "lighthouse": {
+      "approvedCandidate": "u7-12",
+      "candidates": {
+        "u7-12": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:37:56.660Z"
+        }
+      },
+      "alternative": null
+    },
+    "home10": {
+      "approvedCandidate": "q39-3",
+      "candidates": {
+        "q39-3": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:09.491Z"
+        }
+      },
+      "alternative": null
+    },
+    "villa": {
+      "approvedCandidate": "u9-5",
+      "candidates": {
+        "u9-5": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:19.116Z"
+        }
+      },
+      "alternative": null
+    },
+    "home12": {
+      "approvedCandidate": "u5-9",
+      "candidates": {
+        "u5-9": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:36.437Z"
+        }
+      },
+      "alternative": null
+    },
+    "home13": {
+      "approvedCandidate": "u7-2",
+      "candidates": {
+        "u7-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:40.132Z"
+        }
+      },
+      "alternative": null
+    },
+    "stupa": {
+      "approvedCandidate": "u3-2",
+      "candidates": {
+        "u3-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:42.588Z"
+        }
+      },
+      "alternative": null
+    },
+    "buddha": {
+      "approvedCandidate": "q30-3",
+      "candidates": {
+        "q30-3": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:48.196Z"
+        }
+      },
+      "alternative": null
+    },
+    "ruins": {
+      "approvedCandidate": "u4-0",
+      "candidates": {
+        "u4-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:52.060Z"
+        }
+      },
+      "alternative": null
+    },
+    "temple": {
+      "approvedCandidate": "u0-0",
+      "candidates": {
+        "u0-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:53.756Z"
+        }
+      },
+      "alternative": null
+    },
+    "lane": {
+      "approvedCandidate": "u7-7",
+      "candidates": {
+        "u7-7": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:55.636Z"
+        }
+      },
+      "alternative": null
+    },
+    "reservoir": {
+      "approvedCandidate": "30-8",
+      "candidates": {
+        "30-8": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:38:57.651Z"
+        }
+      },
+      "alternative": null
+    },
+    "jeep": {
+      "approvedCandidate": "q41-2",
+      "candidates": {
+        "q41-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:03.500Z"
+        }
+      },
+      "alternative": null
+    },
+    "herd": {
+      "approvedCandidate": "q30-13",
+      "candidates": {
+        "q30-13": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:06.180Z"
+        }
+      },
+      "alternative": null
+    },
+    "leopard": {
+      "approvedCandidate": "30-18",
+      "candidates": {
+        "30-18": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:10.100Z"
+        }
+      },
+      "alternative": null
+    },
+    "rail": {
+      "approvedCandidate": "1-2",
+      "candidates": {
+        "1-2": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:18.692Z"
+        }
+      },
+      "alternative": null
+    },
+    "ridge": {
+      "approvedCandidate": "u5-11",
+      "candidates": {
+        "u5-11": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:20.548Z"
+        }
+      },
+      "alternative": null
+    },
+    "wildlife-leopard": {
+      "approvedCandidate": "pex",
+      "candidates": {
+        "pex": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:22.196Z"
+        }
+      },
+      "alternative": null
+    },
+    "yala-herd": {
+      "approvedCandidate": "q30-13",
+      "candidates": {
+        "q30-13": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:23.844Z"
+        }
+      },
+      "alternative": null
+    },
+    "sigiriya-gardens": {
+      "approvedCandidate": "q0-6",
+      "candidates": {
+        "q0-6": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:28.708Z"
+        }
+      },
+      "alternative": null
+    },
+    "galle-gallery": {
+      "approvedCandidate": "u7-5",
+      "candidates": {
+        "u7-5": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:31.364Z"
+        }
+      },
+      "alternative": null
+    },
+    "kandy-gallery": {
+      "approvedCandidate": "u0-5",
+      "candidates": {
+        "u0-5": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:32.996Z"
+        }
+      },
+      "alternative": null
+    },
+    "anuradhapura-gallery": {
+      "approvedCandidate": "q6-3",
+      "candidates": {
+        "q6-3": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:37.844Z"
+        }
+      },
+      "alternative": null
+    },
+    "polonnaruwa-gallery": {
+      "approvedCandidate": "u4-10",
+      "candidates": {
+        "u4-10": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:40.428Z"
+        }
+      },
+      "alternative": null
+    },
+    "mirissa-gallery": {
+      "approvedCandidate": "u2-3",
+      "candidates": {
+        "u2-3": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:43.292Z"
+        }
+      },
+      "alternative": null
+    },
+    "tangalle-gallery": {
+      "approvedCandidate": "q44-0",
+      "candidates": {
+        "q44-0": {
+          "status": "approved",
+          "note": "",
+          "updatedAt": "2026-12-19T00:39:47.668Z"
+        }
+      },
+      "alternative": null
+    }
+  }
+}

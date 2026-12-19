@@ -1,0 +1,432 @@
+{
+  "scores": [
+    {
+      "file": "00-Homepage.webp",
+      "reference": 6480,
+      "actual": 6477,
+      "delta": -3,
+      "meanRGB": 18.5
+    },
+    {
+      "file": "01-All-Tours.webp",
+      "reference": 3403,
+      "actual": 3408,
+      "delta": 5,
+      "meanRGB": 5.9
+    },
+    {
+      "file": "02-Hills-to-Coast.webp",
+      "reference": 4873,
+      "actual": 4918,
+      "delta": 45,
+      "meanRGB": 10.2
+    },
+    {
+      "file": "03-South-Coast.webp",
+      "reference": 4524,
+      "actual": 4510,
+      "delta": -14,
+      "meanRGB": 7.3
+    },
+    {
+      "file": "04-Wild-Sri-Lanka.webp",
+      "reference": 4636,
+      "actual": 4681,
+      "delta": 45,
+      "meanRGB": 10.8
+    },
+    {
+      "file": "05-Ancient-Cities.webp",
+      "reference": 4557,
+      "actual": 4602,
+      "delta": 45,
+      "meanRGB": 11
+    },
+    {
+      "file": "06-Island-Retreat.webp",
+      "reference": 4524,
+      "actual": 4523,
+      "delta": -1,
+      "meanRGB": 8
+    },
+    {
+      "file": "07-Destinations.webp",
+      "reference": 3163,
+      "actual": 3172,
+      "delta": 9,
+      "meanRGB": 13.3
+    },
+    {
+      "file": "08-Experiences.webp",
+      "reference": 4093,
+      "actual": 4103,
+      "delta": 10,
+      "meanRGB": 8.3
+    },
+    {
+      "file": "09-About.webp",
+      "reference": 2996,
+      "actual": 3003,
+      "delta": 7,
+      "meanRGB": 8.1
+    },
+    {
+      "file": "10-Travel-Guide.webp",
+      "reference": 2941,
+      "actual": 2929,
+      "delta": -12,
+      "meanRGB": 7.3
+    },
+    {
+      "file": "11-Contact.webp",
+      "reference": 1823,
+      "actual": 1867,
+      "delta": 44,
+      "meanRGB": 10.4
+    },
+    {
+      "file": "12-Plan-My-Trip.webp",
+      "reference": 2063,
+      "actual": 2053,
+      "delta": -10,
+      "meanRGB": 8.2
+    },
+    {
+      "file": "13-Sigiriya.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.2
+    },
+    {
+      "file": "14-Ella.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 7.9
+    },
+    {
+      "file": "15-Galle.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.4
+    },
+    {
+      "file": "16-Yala.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.1
+    },
+    {
+      "file": "17-Kandy.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.5
+    },
+    {
+      "file": "18-Nuwara-Eliya.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.3
+    },
+    {
+      "file": "19-Anuradhapura.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.1
+    },
+    {
+      "file": "20-Polonnaruwa.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.1
+    },
+    {
+      "file": "21-Minneriya.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 9.2
+    },
+    {
+      "file": "22-Mirissa.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.1
+    },
+    {
+      "file": "23-Tangalle.webp",
+      "reference": 3470,
+      "actual": 3464,
+      "delta": -6,
+      "meanRGB": 8.3
+    },
+    {
+      "file": "24-Wildlife-safaris.webp",
+      "reference": 3670,
+      "actual": 3661,
+      "delta": -9,
+      "meanRGB": 5.5
+    },
+    {
+      "file": "25-Culture-heritage.webp",
+      "reference": 3670,
+      "actual": 3661,
+      "delta": -9,
+      "meanRGB": 5.6
+    },
+    {
+      "file": "26-Tea-trails-scenic-rail.webp",
+      "reference": 3670,
+      "actual": 3661,
+      "delta": -9,
+      "meanRGB": 5.4
+    },
+    {
+      "file": "27-The-Indian-Ocean.webp",
+      "reference": 3670,
+      "actual": 3661,
+      "delta": -9,
+      "meanRGB": 5.8
+    },
+    {
+      "file": "28-Luxury-stays-private-transfers.webp",
+      "reference": 3632,
+      "actual": 3623,
+      "delta": -9,
+      "meanRGB": 6.2
+    },
+    {
+      "file": "29-Garden-wellness.webp",
+      "reference": 3670,
+      "actual": 3661,
+      "delta": -9,
+      "meanRGB": 5.9
+    },
+    {
+      "file": "30-When-to-visit-Sri-Lanka.webp",
+      "reference": 4224,
+      "actual": 4214,
+      "delta": -10,
+      "meanRGB": 5.2
+    },
+    {
+      "file": "31-A-slow-train-to-Ella.webp",
+      "reference": 4189,
+      "actual": 4178,
+      "delta": -11,
+      "meanRGB": 5.7
+    },
+    {
+      "file": "32-A-day-in-Galle-Fort.webp",
+      "reference": 4189,
+      "actual": 4178,
+      "delta": -11,
+      "meanRGB": 5.3
+    },
+    {
+      "file": "33-Customise-Tour.webp",
+      "reference": 2028,
+      "actual": 2024,
+      "delta": -4,
+      "meanRGB": 7.3
+    },
+    {
+      "file": "34-Travel-Style.webp",
+      "reference": 1768,
+      "actual": 1761,
+      "delta": -7,
+      "meanRGB": 5.1
+    },
+    {
+      "file": "35-Dates-and-Group.webp",
+      "reference": 1768,
+      "actual": 1761,
+      "delta": -7,
+      "meanRGB": 5.4
+    },
+    {
+      "file": "36-Interests.webp",
+      "reference": 1768,
+      "actual": 1785,
+      "delta": 17,
+      "meanRGB": 6.9
+    },
+    {
+      "file": "37-Accommodation.webp",
+      "reference": 1768,
+      "actual": 1761,
+      "delta": -7,
+      "meanRGB": 5.3
+    },
+    {
+      "file": "38-Suggested-Route.webp",
+      "reference": 1858,
+      "actual": 1858,
+      "delta": 0,
+      "meanRGB": 6.6
+    },
+    {
+      "file": "39-Review-Trip.webp",
+      "reference": 1868,
+      "actual": 1861,
+      "delta": -7,
+      "meanRGB": 4.8
+    },
+    {
+      "file": "40-Booking-Enquiry.webp",
+      "reference": 2013,
+      "actual": 1991,
+      "delta": -22,
+      "meanRGB": 4
+    },
+    {
+      "file": "41-Enquiry-Confirmation.webp",
+      "reference": 1523,
+      "actual": 1519,
+      "delta": -4,
+      "meanRGB": 9.7
+    },
+    {
+      "file": "42-Reviews.webp",
+      "reference": 1893,
+      "actual": 1876,
+      "delta": -17,
+      "meanRGB": 4
+    },
+    {
+      "file": "43-Privacy.webp",
+      "reference": 2083,
+      "actual": 2080,
+      "delta": -3,
+      "meanRGB": 4.4
+    },
+    {
+      "file": "44-Terms.webp",
+      "reference": 2083,
+      "actual": 2080,
+      "delta": -3,
+      "meanRGB": 4.4
+    },
+    {
+      "file": "45-FAQs.webp",
+      "reference": 2260,
+      "actual": 2262,
+      "delta": 2,
+      "meanRGB": 5.6
+    },
+    {
+      "file": "46-Page-Not-Found.webp",
+      "reference": 1313,
+      "actual": 1302,
+      "delta": -11,
+      "meanRGB": 8.2
+    },
+    {
+      "file": "47-No-Matching-Tours.webp",
+      "reference": 1727,
+      "actual": 1724,
+      "delta": -3,
+      "meanRGB": 7.6
+    },
+    {
+      "file": "48-Tours-Loading.webp",
+      "reference": 1727,
+      "actual": 1716,
+      "delta": -11,
+      "meanRGB": 6.9
+    },
+    {
+      "file": "49-Tours-Error.webp",
+      "reference": 1727,
+      "actual": 1716,
+      "delta": -11,
+      "meanRGB": 7.9
+    },
+    {
+      "file": "50-Validation-Booking-Enquiry.webp",
+      "reference": 2013,
+      "actual": 2021,
+      "delta": 8,
+      "meanRGB": 6.1
+    },
+    {
+      "file": "51-Retry-Booking-Enquiry.webp",
+      "reference": 2158,
+      "actual": 2129,
+      "delta": -29,
+      "meanRGB": 4.7
+    },
+    {
+      "file": "52-Tours-Filtered.webp",
+      "reference": 1908,
+      "actual": 1901,
+      "delta": -7,
+      "meanRGB": 8
+    },
+    {
+      "file": "53-Hills-to-Coast-Expanded.webp",
+      "reference": 5854,
+      "actual": 5897,
+      "delta": 43,
+      "meanRGB": 8.1
+    }
+  ],
+  "checks": [
+    [],
+    [],
+    [],
+    null,
+    null,
+    null,
+    null,
+    [],
+    null,
+    null,
+    null,
+    [],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [],
+    [],
+    null,
+    null,
+    null,
+    [],
+    null,
+    [],
+    null,
+    null,
+    null,
+    null,
+    []
+  ],
+  "issues": [],
+  "links": 206
+}
